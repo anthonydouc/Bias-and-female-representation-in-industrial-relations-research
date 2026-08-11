@@ -1,1 +1,1 @@
-Data and Stata files used in the paper, Female Representation Matters: Bias and Female Representation in Industrial Relations Research, accepted for publication in the journal, British Journal of Industrial Relations..
+Data and Stata files used in the paper, Female Representation Matters: Bias and Female Representation in Industrial Relations Research, accepted for publication in the journal, British Journal of Industrial Relations.
